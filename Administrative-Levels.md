@@ -17,7 +17,7 @@ The fan-out ratio is generally factors of eight until geographic boundaries limi
        a walk-in health-care clinic, and a small hospice.
      * A village provides care for its own indigent, handicapped, and elderly.
      * A village manages its local streets.
-   * A [[county]] has eight [[village]].
+   * A [[county]] has eight [[village]]s.
      * A county population is about 64,000 adults with 16,000 children.
      * A county administers a community college, small hospital, district court, and rehabilitation.
      * The county manages minor roads that are outside villages.
@@ -28,11 +28,27 @@ The fan-out ratio is generally factors of eight until geographic boundaries limi
    * A [[metro]] has eight [[county]].
      * A metro population is about 512,000 adults with 128,000 children.
      * A metro supports a small college, a general hospital, utilities, public transportation, and major (inter-village) highways.
-   * A [[region]] has eight [[metro]].
-     * A region population is about 4 million adults with 1 million children.
-     * A region supports a university, specialized health facilities.
-     * A region manages its own disaster planning and disaster volunteers (volunteer guard).   
-       In an major disaster, regions will send volunteers to other regions.
+   * A [[province]] has eight [[metro]]s.
+     * A province population is about 4 million adults with 1 million children.
+     * A province supports a university, specialized health facilities.
+     * A province manages its own disaster planning and disaster volunteers (volunteer brigade).   
+       In an major disaster, province will send volunteers to other provinces.
+     * Note: Armies are unneeded and illegal. No brigades may be organized above this level.
+   * A [[region]] has eight [[province]]s.
+     * A region population is about 32 million adults with 8 million children.
+     * A region manages the regional transportation systems including highways, rails, canals, and airports.
+     * A region manages navigable waterways.
+     * A region supports agriculture research for the local agricultural industry.
+   * A [[continental]] has eight [[region]]s.
+     * A continental population is about 256 million adults with 64 million children.
+     * A continental supports continental highways, rails, and airports.
+   * A [[planetary]] has eight [[continental]] subdivisions.
+     * The planetary population is about 4 billion adults with 1 billion children.
+     * The planetary supports inter-continental infrastructure.
+       * The planetary controls the oceans and seas, atmosphere, electromagnetic bandwidth, near-earth orbits, and the planetary currency.
+     * The planetary is responsible for preventing and responding to pandemics. 
+
+Note that every level of administration may delegate to the levels below, and collaborate up, down, and sideways. 
 
 
      
