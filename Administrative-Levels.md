@@ -53,7 +53,7 @@ The fan-out ratio is generally factors of eight until geographic boundaries limi
      * The planetary adjudicates regional and continental disputes.
        * The planetary enforces disarmament.
        * The planetary may muster an army by drafting citizens from the entire population.
-       * The planetary is supported by an annual head tax on all citizens. 
+       * The planetary is supported by an annual head tax paid by all non-indigent citizens. 
 
 Note that every level of administration may delegate to the levels below, and collaborate up, down, and sideways. 
 
