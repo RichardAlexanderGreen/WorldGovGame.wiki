@@ -22,14 +22,16 @@ The fan-out ratio is generally factors of eight until geographic boundaries limi
      * A county administers a community college, small hospital, district court, and rehabilitation.
      * The county manages minor roads that are outside villages.
      * In addition the the villages, the county includes sufficient agricultural area to be self-sufficient.
-       * We will allocate about 0.5 hectare per person.
-       * We will need about 40,000 hectare. 
-       * This implies that the county requires about 400 square kilometer (20 kilometer by 20 kilometer). 
+       * We will allocate about 2 hectare per person.
+       * We will need about 160,000 hectare. 
+       * This implies that the county requires about 1,600 square kilometer (40 kilometer by 40 kilometer). 
    * A [[metro]] has eight [[county]].
      * A metro population is about 512,000 adults with 128,000 children.
+     * The metro area should be over 12,800 square kilometer to include sufficient farm land.
      * A metro supports a small college, a general hospital, utilities, public transportation, and major (inter-village) highways.
    * A [[province]] has eight [[metro]]s.
      * A province population is about 4 million adults with 1 million children.
+     * The province area should be over well over 100,000 square kilometer to allow sufficient farm land and wild areas.
      * A province supports a university, specialized health facilities.
      * A province manages its own disaster planning and disaster volunteers (volunteer brigade).   
        In an major disaster, province will send volunteers to other provinces.
