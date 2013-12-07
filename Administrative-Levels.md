@@ -43,12 +43,17 @@ The fan-out ratio is generally factors of eight until geographic boundaries limi
      * A region supports agriculture research for the local agricultural industry.
    * A [[continental]] has eight [[region]]s.
      * A continental population is about 256 million adults with 64 million children.
-     * A continental supports continental highways, rails, and airports.
+     * A continental supports continental highways, rails, and air traffic control.
    * A [[planetary]] has eight [[continental]] subdivisions.
      * The planetary population is about 4 billion adults with 1 billion children.
      * The planetary supports inter-continental infrastructure.
        * The planetary controls the oceans and seas, atmosphere, electromagnetic bandwidth, near-earth orbits, and the planetary currency.
-     * The planetary is responsible for preventing and responding to pandemics. 
+     * The planetary is responsible for preventing and responding to epidemics.      
+     * The planetary supports major research initiatives in the basic sciences.
+     * The planetary adjudicates regional and continental disputes.
+       * The planetary enforces disarmament.
+       * The planetary may muster an army by drafting citizens from the entire population.
+       * The planetary is supported by an annual head tax on all citizens. 
 
 Note that every level of administration may delegate to the levels below, and collaborate up, down, and sideways. 
 
