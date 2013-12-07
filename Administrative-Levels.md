@@ -7,7 +7,7 @@ The population of various levels may vary by a factor of 12 or so. The main dist
    * A [[block]] has at least 8 households. That means 16 adults and about 4 children. (aged zero to twenty)
      * The geography of the block includes a central square to be administered by the block`s citizens.
    * A [[neighborhood]] has eight [[block]].  
-     * A low-density population is about 128 adults with 32 children.
+     * A low-density population is about 100 adults with 25 children.
      * A neighborhood administers one vacant block.
    * A [[ward]] has eight [[neighborhood]].
      * A low-density population is about 1,000 adults with 250 children.   
