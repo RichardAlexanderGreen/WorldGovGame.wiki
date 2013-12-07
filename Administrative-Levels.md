@@ -6,14 +6,15 @@ The population of various levels may vary by a factor of 12 or so. The main dist
      Our administrative levels do not include household governance.
    * A [[block]] has at least 8 households. That means 16 adults and about 4 children. (aged zero to twenty)
      * The geography of the block includes a central square to be administered by the block`s citizens.
-   * A [[neighborhood]] has eight [[block]].  
+   * A [[neighborhood]] has eight [[block]]s.  
      * A low-density population is about 100 adults with 25 children.
-     * A neighborhood administers one vacant block.
-   * A [[ward]] has eight [[neighborhood]].
+     * A neighborhood administers one vacant block - typically a park square but other usages, such as parking may make more sense to the residents.
+     * A neighborhood administers its own security infrastructure and internal streets and walkways.
+   * A [[ward]] has eight [[neighborhood]]s.
      * A low-density population is about 1,000 adults with 250 children.   
        (We are rounding-down to simplify arithmetic from this level up.)
      * A ward administers a central area zoned for schools (elementary, middle, high) and recreation.
-   * A [[village]] has eight [[ward]].
+   * A [[village]] has eight [[ward]]s.
      * A low-density population is about 8,000 adults with 2,000 children.
      * A village administers a central area zoned for small business (retail and light industry), 
        a walk-in health-care clinic, and a small hospice.
