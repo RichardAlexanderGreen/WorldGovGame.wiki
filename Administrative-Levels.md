@@ -1,6 +1,6 @@
 **Levels**  
 The fan-out ratio is generally factors of eight until geographic boundaries limit the fan-out.
-   * A typical [household] has 2 adult citizens. 
+   * A typical [[household]] has 2 adult citizens. 
      But the number of adults varies between 1 and 4, and some households have one or two children.
    * A [block] has 8 households. That means about 16 adults and about 4 children. (aged zero to twenty)
      * The geography of the block includes a central square to be administered by the block`s citizens.
