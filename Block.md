@@ -1,4 +1,4 @@
-Generally a block is assumed to have 8 households and/or about 16 adults.
+Generally a block is assumed to have about 8 households and about 16 adults.
 An urban block may be an enclave of joined houses or even a single floor of an apartment building.
 It is a convenient unit for administrative purposes and it is assumed to administer some common area or infrastructure. 
 * In the case of an apartment floor, there would at least be a hallway.
