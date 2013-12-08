@@ -57,6 +57,20 @@ The population of various levels may vary by a factor of 12 or so. The main dist
        * The planetary enforces disarmament.
        * The planetary may muster an army by drafting citizens from the entire population.
        * The planetary is supported by an annual head tax paid by all non-indigent citizens. 
+   * The [[solar]] has [[planetary]] subdivisions.
+     * The current subdivisions include [[Earth]], [[cislunar]], [[Mars]], [[Belt]].
+     * The solar taxes and regulates corporations.
+       * Corporations are defined to include any kind of limited liability company.
+       * There is a separate legislature for corporations. [[Corporate Plenum]].
+       * Human representatives are drafted at random from registered corporation employees.
+       * Representatives have equal votes regardless of the taxes paid by their respective corporations.
+         * Corporations game the rule by proliferating subunits.
+           This is partially limited by a "head" tax paid by each subunit.
+           Each corporation is required to have at least 5 human employees.
+     * Solar provides interplanetary infrastructure.
+       * Radiation prediction and warning.
+       * Collision avoidance (includes tracking of both natural and man-made objects).
+       * Space junk clean-up.
 
 Note that every level of administration may delegate to the levels below, and collaborate up, down, and sideways. 
 
