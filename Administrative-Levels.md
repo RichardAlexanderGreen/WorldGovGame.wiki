@@ -64,8 +64,8 @@ The population of various levels may vary by a factor of 12 or so. The main dist
        * There is a separate legislature for corporations. [[Corporate Plenum]].
        * Human representatives are drafted at random from registered corporation employees.
        * Representatives have equal votes regardless of the taxes paid by their respective corporations.
-         * Corporations game the rule by proliferating subunits.
-           This is partially limited by a "head" tax paid by each subunit.
+         * Corporations game the rule by proliferating subunit corporations.  
+           This is partially limited by a "head" tax paid by each corporation.   
            Each corporation is required to have at least 5 human employees.
      * Solar provides interplanetary infrastructure.
        * Radiation prediction and warning.
