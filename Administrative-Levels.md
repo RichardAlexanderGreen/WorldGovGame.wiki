@@ -66,7 +66,7 @@ The population of various levels may vary by a factor of 12 or so. The main dist
        * Representatives have equal votes regardless of the taxes paid by their respective corporations.
          * Corporations game the rule by proliferating subunit corporations.  
            This is partially limited by a "head" tax paid by each corporation.   
-           Each corporation is required to have at least 5 human employees.
+           Each corporation is required to have at least 5 dedicated human employees.
      * Solar provides interplanetary infrastructure.
        * Radiation prediction and warning.
        * Collision avoidance (includes tracking of both natural and man-made objects).
