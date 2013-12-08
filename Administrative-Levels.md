@@ -24,10 +24,10 @@ The population of various levels may vary by a factor of 12 or so. The main dist
      * A low-density population is about 64,000 adults with 16,000 children.
      * A county administers a community college, small hospital, district court, and rehabilitation.
      * The county manages minor roads that are outside villages.
-     * In addition the the villages, the county includes sufficient agricultural area to be self-sufficient.
+     * In addition the the villages, the county includes sufficient agricultural area for [[population sufficiency]].
        * We will allocate about 2 hectare per person.
        * We will need about 160,000 hectare. 
-       * This implies that the county requires about 1,600 square kilometer (40 kilometer by 40 kilometer). 
+       * This implies that a low-population county requires about 1,600 square kilometer (40 kilometer by 40 kilometer). 
    * A [[metro]] has eight [[county]].
      * A low-density population is about 512,000 adults with 128,000 children.
      * The metro area should be over 12,800 square kilometer to include sufficient farm land.
