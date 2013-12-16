@@ -8,4 +8,6 @@ http://www.modelgovernment.org/en/
 
 http://globaldemocracymanifesto.wordpress.com/english-2/
 
+http://en.wikipedia.org/wiki/The_City_of_the_Sun
+
 https://www.openpetition.de/petition/online/fuer-die-einfuehrung-von-volksentscheiden-als-alleinige-grundlage-der-politischen-entscheidungsfindu
