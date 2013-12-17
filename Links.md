@@ -5,8 +5,8 @@ Google: Richard Mochelle Australia
 * http://vernonhuffman.blogspot.com/2011/10/proposed-constitution-of-north-america.html
 
 Google; Lawrence Lessig
-http://youtu.be/mw2z9lV3W1g -- 
-http://en.wikipedia.org/wiki/Lawrence_Lessig
+* http://youtu.be/mw2z9lV3W1g -- 
+* http://en.wikipedia.org/wiki/Lawrence_Lessig
 
 http://www.modelgovernment.org/en/
 
