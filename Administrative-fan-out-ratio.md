@@ -1,6 +1,9 @@
 In my idealized administrative hierarchy, I have designed a fan-out ratio of 8.
 I picked this number because it is the ideal size for a committee. Not too large and not too small.
 
+The constitution should have some means of "re-districting" to maintain this ratio and to assure the intended capabilities of the subunits. For example: If the fan-out falls below 5 or exceeds (say) 10, the redistricting algorithm should be applied to rebalance that unit by reassigning adjacent subunits.
+
+### How does this compare to the existing USA fan-out ratios?
 The USA federal system has a fan-out ratio on the order of 50-60 for the first two layers.
 * USA ==> 50 states + several territories.
 * States have an average is about 50 counties. (3144 county and county-equivalent / 60)
