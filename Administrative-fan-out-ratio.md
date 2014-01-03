@@ -1,4 +1,4 @@
-In out idealized administrative hierarchy, we have designed a fan-out ratio of 8.
+In our idealized administrative hierarchy, we have designed a fan-out ratio of 8.
 We picked this number because it is the ideal size for a committee. Not too large and not too small.
 
 The constitution should have some means of "re-districting" to maintain this ratio and to assure the intended capabilities of the subunits. For example: If the fan-out falls below 5 or exceeds (say) 10, the redistricting algorithm should be applied to rebalance that unit by reassigning adjacent subunits.
