@@ -1,9 +1,9 @@
-A neighborhood has eight [[block]]s in its jurisdiction.
+A neighborhood has eight [[neighborhood block]]s in its jurisdiction.
 The blocks border a common park square that is administered by the block governance.
 
 The population of a idealized suburban neighborhood is assumed to include 64 (8x8) households with something on the order of 128 adults and 20-30 children (aged 0 to 20). Urban neighborhoods, even relatively idealized ones, may have 12 times those numbers. (1200-1500 adults and 300-400 children) Of course, there will be variations in populations from place to place.
 
-**Security**   
+**Neighborhood Security**   
 The neighborhood administers the 
    * common areas (commons, sidewalks, interior driveways, parking), and 
    * neighborhood security (neighborhood watch, gatehouse, doorman, video cameras, alarms, street lamps, et cetera).
