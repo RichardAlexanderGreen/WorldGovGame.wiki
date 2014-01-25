@@ -8,7 +8,7 @@ The following outline identifies the main concepts of the participatory democrac
     * Problem Description
     * Solution Description
     * Supporting Points
-    * Cost Estimates (Initial investment, yearly maintenance, decommissioning)
+    * Cost Estimates (initial investment, yearly operation and maintenance, decommissioning)
   * The committee considering proposals considers some number (say 10) at a time and ranks them.
   * Ranking is based on the number of points each proposal gets from the committee members.
   * Each member is allocated 100 points.
