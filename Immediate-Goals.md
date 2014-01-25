@@ -12,6 +12,7 @@ The following list identifies the defects we expect will be reduced by our desig
   * In the proposed [[draft democracy]], personality is no longer a question. So "public information" may focus more on issues. Disinformation is still possible, but probably less effective because draftees will be working with specific proposals rather than distorted proposals.
 * Voter turn-out is poor.   
   When voter turn-out is poor, the "sample" of opinion is in danger of being unrepresentative of the general populace. 
+  * In the proposed [[draft democracy]], the draftees are selected at random from the entire population of adult tax-payers that pay taxes allocated to the jurisdiction ([[level]]). This means that every adult has an equal chance of participating.
 * Taxes are not coupled to benefits.  
   I do not mind paying a tax as long as I believe that I will receive the benefits the tax funds. Governments tax assets and transactions because they can, not because they provide benefits directed to those asset and transaction owners. Taxes go into a "general fund" which is then allocated by processes that are rather opaque.    
   * The proposed [[fair taxes]] earmark taxes for specific sets of purposes. Thus the costs (taxes) are tied to the benefits. 
