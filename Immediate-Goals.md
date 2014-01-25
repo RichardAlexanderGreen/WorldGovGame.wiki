@@ -1,6 +1,6 @@
 There is only so much we can do to remove the governmental defects identified in [[Motivations]]. In particular, we can only do so much to reduce corruption. Any system we invent will be gamed, any rule circumvented. But we can invent to change the game and increase the visibility of those who circumvent the system.  
 
-The following list identifies the defects we expect will be reduced by our design for a [[Draft Democracy]].
+The following list identifies the defects we expect will be reduced by our design for a [[draft democracy]].
 * Representatives are corrupted by campaign contributions and other bribes.   
   Advertising is expensive. When a candidate needs to advertise in order to improve their chances of being elected, they become beholden to those who paid for the advertising. There is a well known tendency to reciprocate in some fashion. That means that the representative is giving priority to contributors before constituents. 
   * With no elections, there will be no advertising.    
