@@ -2,7 +2,7 @@ The game is meant to be realistic but playable.
 However, the skills required are those of educated adults.
 The following outline identifies the main concepts of the participatory democracy which is the background and playing field for the game.
 
-* Proposals - Making the Legislative Agenda  
+* Proposals - Making the Legislative *Agenda*  
   * Proposals are submitted via a form with the following slots:
     * Title
     * Problem Description
