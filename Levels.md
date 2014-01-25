@@ -1,5 +1,5 @@
 **Levels**  
-The [[administrative fan-out ratio]] is generally factors of eight until geographic boundaries limit the fan-out.
+The [[fan-out]] is generally factors of eight until geographic boundaries limit the fan-out.
 The population of various levels may vary by a factor of 12 or so. The main distinguishing factor is not the population, but the nature of what the level administers.
    * A typical [[household]] has 2 adult citizens. 
      But the number of adults varies between 1 and 4, and about 20-25% of households will have one or two children (aged 20 or less).  
