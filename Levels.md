@@ -11,18 +11,20 @@ The population of various levels may vary by a factor of 12 or so. The main dist
      * A neighborhood administers one vacant block - typically a park square but other usages, such as parking may make more sense to the residents.
      * A neighborhood administers its own security infrastructure and internal streets and walkways.
    * A [[ward]] has eight [[neighborhood]]s.
-     * A low-density population is about 1,000 adults with 250 children.   
+     * A low-density population is about 1000 adults with 250 children.   
        (We are rounding-down to simplify arithmetic from this level up.)
-     * A ward administers a central area zoned for schools (elementary, middle, high) and recreation.
+     * Each ward administers child care, a nursery school, and elementary school (grades 1-5), and recreational facilities.
    * A [[village]] has eight [[ward]]s.
      * A low-density population is about 8,000 adults with 2,000 children.
+     * Each village administers a middle School (grades 6,7,8) and a high school (grades 9-12).
      * A village administers a central area zoned for small business (retail and light industry), 
        a walk-in health-care clinic, and a small hospice.
      * A village provides care for its own indigent, handicapped, and elderly.
      * A village manages its local streets.
    * A [[county]] has eight [[village]]s.
      * A low-density population is about 64,000 adults with 16,000 children.
-     * A county administers a community college, small hospital, district court, and rehabilitation.
+     * A county administers a community college / vocational school to serve 3-4,000 teens and adults.
+     * Infrastructure includes a small hospital, district court, and social rehabilitation facilities.
      * The county manages minor roads that are outside villages.
      * In addition the the villages, the county includes sufficient agricultural area for [[population sufficiency]].
        * We will allocate about 2 hectare per person.
@@ -35,7 +37,7 @@ The population of various levels may vary by a factor of 12 or so. The main dist
    * A [[province]] has eight [[metro]]s.
      * A low-density population is about 4 million adults with 1 million children.
      * The province area should be over well over 100,000 square kilometer to allow sufficient farm land and wild areas.
-     * A province supports a university, specialized health facilities.
+     * A province supports a free university, specialized health facilities.
      * A province manages its own disaster planning and disaster volunteers (volunteer brigade).   
        In an major disaster, province will send volunteers to other provinces.
      * Note: Armies are unneeded and illegal. No brigades may be organized above this level.
