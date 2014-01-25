@@ -3,6 +3,7 @@ Welcome to the WorldGovGame wiki!
 The basic idea of the "game" is to implement and then test via role-playing and simulation.
 
 The game players are operating the strategy and budgeting (legislative) branch of a democratic government.
+See: [[Motivations]]
 
 The government is a federal model with local services controlled and implemented locally.
 See: [[Administrative Levels]].
