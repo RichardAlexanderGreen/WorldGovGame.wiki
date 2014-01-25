@@ -18,7 +18,7 @@ Representatives drafted to serve at higher levels will have some experience serv
    * Journalist and Purchasing Agent scores are TBD.
 
 **Levels**  
-The fan-out ratio between [[Administrative Levels]] is generally factors of eight up to the national or continental level. The smallest level is a block (about 20 people), the highest is the planet (several billion). There are approximately 40 (10x4) levels of legislative difficulty. Hence, there will be about 40 levels of player ranking.
+The fan-out ratio between [[Levels]] is generally factors of eight up to the national or continental level. The smallest level is a block (about 20 people), the highest is the planet (several billion). There are approximately 40 (10x4) levels of legislative difficulty. Hence, there will be about 40 levels of player ranking.
    * At each level of legislation, the degree of difficulty is (IMO):
      * Writing proposals.
      * Ranking proposals.
