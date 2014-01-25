@@ -6,7 +6,7 @@ The game players are operating the strategy and budgeting (legislative) branch o
 See: [[Motivations]]
 
 The government is a federal model with local services controlled and implemented locally.
-See: [[Administrative Levels]].
+See: [[Levels]].
 
 Representatives are drafted from the general populace of tax paying adults. They are assigned (drafted) to serve on one of three committees that determine the a next period budget. There is a proposal ranking committee, a proposal means (minimum feasible budget) committee that adjusts budgets for top-ranked proposals, and a budget allocation committee whose members votes revenue shares in support of proposals. Proposals that are not funded do not pass. See: [[Draft Democracy]]
 
