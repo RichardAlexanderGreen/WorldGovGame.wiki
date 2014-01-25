@@ -24,3 +24,7 @@ The more detailed implication is that the source of the tax revenue should be be
 * The regulation of financial markets should be supported by a "sales" tax based on the buyers payments. The tax may vary according to the type of instrument. But untaxed instruments have no related services. 
 * Military services should be supported by a tax on international imports and exports. 
 
+**Paying for the draft:**
+* The operation of the legislature is a kind of administrative overhead. Draftees are compensated for their time. The compensation is related to the prior years' (from one to X years) average income. If the draftee serves for two weeks, the compensation should be equivalent to 2 weeks of the individual's average weekly income based on their tax filings.
+* The cost of compensating the draftees is paid via a flat tax on personal income. As a consequence, everyone has an interest in minimizing the legislative session time. 
+
