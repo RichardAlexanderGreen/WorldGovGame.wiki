@@ -1,7 +1,9 @@
 The [[solar]] government administers business services and regulations. 
 Corporate taxes pay for most of those services.
+Note: Our definition of "corporation" includes all limited liability companies and partnerships.
+(Perhaps we should widen the definition to include all parties that employ more than a certain number of workers. Thus all enterprises, regardless of their ownership or structure, would be included.)
 
-Because corporations are tax-payers, their employees have a right to participate in deciding how those corporation taxes are spent. While current (2014) law treats corporations as something between a privileged citizen and a sovereign nation, the proposed [[legislative]] system only allows employees a vote in the Corporate Plenum.
+Because corporations are tax-payers, their employees have a right to participate in deciding how those corporation taxes are spent. While current (2014) laws treat corporations as something between a privileged citizen and a sovereign nation, the proposed [[draft democracy]] system only allows corporate employees a vote in the Corporate Plenum. Corporate employees may be drafted to serve in the Corporate Plenum.
 
 Business services include 
 * regulation of standards
