@@ -1,11 +1,8 @@
 Our current tax system will tax anything it can and spend the resulting revenue without any relation between revenue source and government service or regulatory effect. The result lacks rationality and equity.
 
 The basic principle of fair taxes is the relationship between a tax and a service is relatively direct.
-The main implication is that tax revenues are "ear-marked" for a purpose.
-
-The more detailed implication is that property taxes only pay for services that benefit or regulate property. 
-Thus fire protection services are may be supported by a tax on building value. 
-But education should be supported by a tax on income because the relationship between revenue and effect is more direct than that between, say, education and property.  
+The main implication is that tax revenues are "ear-marked" for a limited set of purposes.
+The more detailed implication is that the source of the tax revenue should be benefited (or regulated) by the government service that spends or invests the revenue.  
 
 **Some of the more obvious relationships:**
 
@@ -23,5 +20,6 @@ But education should be supported by a tax on income because the relationship be
 * Education should be supported by a flat tax on income but allocated to students regardless of their family or community incomes.
 * Military services should be supported by a tax on international imports and exports.
 * Health services should be supported by a tax on personal income.
+* Old-age pensions and minimum income guarantees should be supported by a tax on personal income.
 
  
