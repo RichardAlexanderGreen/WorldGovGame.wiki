@@ -18,8 +18,9 @@ The more detailed implication is that the source of the tax revenue should be be
 
 **Some of the less obvious relationships:**
 * Education should be supported by a flat tax on income but allocated to students regardless of their family or community incomes.
-* Military services should be supported by a tax on international imports and exports.
 * Health services should be supported by a tax on personal income.
 * Old-age pensions and minimum income guarantees should be supported by a tax on personal income.
+* Criminal investigations and police that regulate illegal trades should be paid for by a sales tax on the legalized trades. (e.g. Suppression of illegal drug sales should be paid by a tax on legal drug sales.)
+* The regulation of financial markets should be supported by a "sales" tax based on the buyers payments. The tax may vary according to the type of instrument. But untaxed instruments have no related services. 
+* Military services should be supported by a tax on international imports and exports. 
 
- 
