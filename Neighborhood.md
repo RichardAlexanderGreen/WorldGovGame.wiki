@@ -8,3 +8,8 @@ The neighborhood administers the
    * common areas (commons, sidewalks, interior driveways, parking), and 
    * neighborhood security (neighborhood watch, gatehouse, doorman, video cameras, alarms, street lamps, et cetera).
    * In some contexts, the neighborhood may wish to control access to the neighborhood with a gatehouse or doorman. (A gatehouse implies a fence or wall that must also be managed.)
+
+**Ideal Size**
+* Social science may suggest maximum and minimum sizes for effective (self-organizing) neighborhoods. 
+* Below a minimum size (e.g. 20 households) the neighborhood may be unable to administer the commons and security.
+* Above a maximum size (e.g. 700 people) the neighborhood may lack a needed sense of community. 
