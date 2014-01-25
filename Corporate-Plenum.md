@@ -1,7 +1,7 @@
 The [[solar]] government administers business services and regulations. 
 Corporate taxes pay for most of those services.
 
-Because corporations are tax-payers, their employees have a right to participate in deciding how those taxes are spent. While current (2014) law treats corporations as something between a privileged citizen and a sovereign nation, the proposed legal system only allows employees a vote in the Corporate Plenum.
+Because corporations are tax-payers, their employees have a right to participate in deciding how those corporation taxes are spent. While current (2014) law treats corporations as something between a privileged citizen and a sovereign nation, the proposed [[legislative]] system only allows employees a vote in the Corporate Plenum.
 
 Business services include 
 * regulation of standards
