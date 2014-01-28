@@ -38,7 +38,7 @@ The following outline identifies the main processes of the participatory democra
     * No member can vote more than (say 10%) of the funds needed to validate a proposal.
     * Therefore, a minimum percentage of members (say 10 out of 100) must vote shares.
 
-* Timing
+* Flow and Timing
   * The funding (budget) process decides the trade-offs between all of the demands and proposals.
   * Most governmental units have very little "discretionary" income.
   * To continue to function at current levels, most services must continue to be funded at current levels.
