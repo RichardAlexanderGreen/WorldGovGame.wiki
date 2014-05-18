@@ -1,6 +1,6 @@
 Our current tax system will tax anything it can and spend the resulting revenue without any relation between revenue source and government service or regulatory effect. The result lacks rationality and equity.
 
-The basic principle of fair taxes is the relationship between a tax and a service is relatively direct.
+The basic principle of fair taxes is that the relationship between a tax and a service should be  relatively direct.
 The main implication is that tax revenues are "earmarked" for a limited set of purposes.
 The more detailed implication is that the source of the tax revenue should be benefited (or regulated) by the government service that spends or invests the revenue.  
 
