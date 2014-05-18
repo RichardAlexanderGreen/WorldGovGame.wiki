@@ -26,7 +26,7 @@ The more detailed implication is that the source of the tax revenue should be be
 
 **Paying for the draft:**
 * The operation of the legislature session is a kind of administrative overhead. Draftees are compensated for their time. The compensation is related to the prior years' (from one to X years) average income. If the draftee serves for two weeks, the compensation should be equivalent to 2 weeks of the individual's average weekly income based on their tax filings.
-* * A possible alternative: Draftees are paid the minimum wage. They may, if they wish, buy "draft insurance" if they wish to cover the difference between the minimum wage and their normal wage. Said insurance could be provided by a third party or the government itself. But in either case, it must be self-sustaining.
+* A possible alternative: Draftees are paid the minimum wage. They may, if they wish, buy "draft insurance" if they wish to cover the difference between the minimum wage and their normal wage. Said insurance could be provided by a third party or the government itself. But in either case, it must be self-sustaining.
 * The cost of compensating the draftees is paid via a flat tax on personal income. As a consequence, all earners have an interest in minimizing the legislative session length. 
 * Employers and business partners are without the draftee's services during the legislative session when and where the draftee is serving. As a consequence, employers also have an interest in minimizing the legislative [[session length]]. 
 
