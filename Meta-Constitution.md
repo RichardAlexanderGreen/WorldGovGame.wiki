@@ -6,4 +6,9 @@
 * Roles: Who has which responsibilities? How are people/entities selected for each role?
 * Constraints: What organizational actions are forbidden? What organizational actions are required?
 
-### Ethics and Opportunities are the source of proposals.
+### Ethics, Aesthetics, and Opportunities are the source of proposals.
+* Proposals are meant to improve some quality -- generally the "quality of life" for those affected.
+* A proposal identifies a goal: What should be improved? (and Why when that is not obvious).
+* A proposal defines a solution or solution-enabling action to be enabled/funded.
+* Ethical/Compassionate attitudes inspire proposals to reduce the harms experienced by some affected group.
+* Aesthetic/Optimistic attitudes inspire proposals to improve infrastructure, enable research.
