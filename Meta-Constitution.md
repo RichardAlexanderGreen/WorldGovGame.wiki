@@ -12,3 +12,8 @@
 * A proposal defines a solution or solution-enabling action to be enabled/funded.
 * Ethical/Compassionate attitudes inspire proposals to reduce the harms experienced by some affected group.
 * Aesthetic/Optimistic attitudes inspire proposals to improve infrastructure, enable research.
+
+### Rules and Ethics regulate citizen, representative, judicial, and executive behavior.
+* Rules and Guidelines indicate the constraints and responses expected of participants.
+* Rules define the process and forms of censure.
+* Group ethical standards motivate censure initiative and prosecution.
