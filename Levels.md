@@ -50,7 +50,7 @@ The population of various levels may vary by a factor of 12 or so. The main dist
      * A low-density population is about 256 million adults with 64 million children.
      * A continental supports continental highways, rails, and air traffic control.
    * A [[planetary]] has eight [[continental]] subdivisions.
-     * The low-density population is about 4 billion adults with 1 billion children.
+     * The low-density population is about 2 billion adults with 500 million children.
      * The planetary supports inter-continental infrastructure.
        * The planetary controls the oceans and seas, atmosphere, electromagnetic bandwidth, near-earth orbits, and the planetary currency.
      * The planetary is responsible for preventing and responding to epidemics.      
