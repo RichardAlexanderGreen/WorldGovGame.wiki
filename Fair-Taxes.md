@@ -12,7 +12,7 @@ The more detailed implication is that the source of the tax revenue should be be
 * Payroll taxes (paid by employees and employers) are appropriate for the support of employee protections.
 * Transaction fees are appropriate for services that regulate markets and register ownership.
 * Resource extraction taxes are appropriate for assuring that land is rehabilitated when the resource is exhausted.
-* Transportation infrastructure may be supported by fuel taxes.
+* Transportation infrastructure may be supported by a tax on ton-miles (currently, fuel tax is a proxy).
 * Parks and recreational facilities may be supported by a distance-related property tax. 
 * Disaster services may be supported by a tax on buildings.
 
