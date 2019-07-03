@@ -37,6 +37,8 @@ The following outline identifies the main processes of the participatory democra
   * No single legislator can fully fund a proposal. 
     * No member can vote more than (say 10%) of the funds needed to validate a proposal.
     * Therefore, a minimum percentage of members (say 10 out of 100) must vote shares.
+__This contradicts the idea of effective committees being limited to eight members.__
+
 
 * Flow and Timing
   * The funding (budget) process decides the trade-offs between all of the demands and proposals.
