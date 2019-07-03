@@ -16,4 +16,5 @@ Business services include
 * resource reserves
 * intellectual property 
 * stockholder protections
-* mediation of contracts where one or more parties is a corporation (this service should be funded by fees, not taxes)
+* mediation of contracts where one or more parties is a corporation 
+(This service should be funded by fees, not taxes.)
