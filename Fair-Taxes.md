@@ -17,7 +17,7 @@ The more detailed implication is that the source of the tax revenue should be be
 * Disaster services may be supported by a tax on buildings.
 
 **Some of the less obvious relationships:**
-* Education should be supported by a flat tax on income but allocated to students regardless of their family or community incomes.
+* Education should be supported by a flat tax on income but allocated to students regardless of their family or community incomes. Alternatively: Education might be funded by a flat-tax on that institution's student's (future) income. (Perhaps, this would motivate educators to focus on productivity-related training rather than general knowledge.)
 * Health services should be supported by a tax on personal income.
 * Old-age pensions and minimum income guarantees should be supported by a tax on personal income.
 * Criminal investigations and police that regulate illegal trades should be paid for by a sales tax on the legalized trades. (e.g. Suppression of illegal drug sales should be paid by a tax on legal drug sales.)
