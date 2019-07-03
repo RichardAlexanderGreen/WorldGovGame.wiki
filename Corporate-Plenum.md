@@ -7,7 +7,6 @@ Because corporations are tax-payers, their employees have a right to participate
 
 Business services include 
 * regulation of standards
-* mediation of contracts where one or more parties is a corporation
 * consumer protection
 * regulation of markets
 * communication systems
@@ -17,4 +16,4 @@ Business services include
 * resource reserves
 * intellectual property 
 * stockholder protections
- 
+* mediation of contracts where one or more parties is a corporation (this service should be funded by fees, not taxes)
