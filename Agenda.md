@@ -37,7 +37,7 @@ The following outline identifies the main processes of the participatory democra
   * No single legislator can fully fund a proposal. 
     * No member can vote more than (say 10%) of the funds needed to validate a proposal.
     * Therefore, a minimum percentage of members (say 10 out of 100) must vote shares.
-__This contradicts the idea of effective committees being limited to eight members.__
+_This contradicts the idea of effective committees being limited to eight members._
 
 
 * Flow and Timing
@@ -45,4 +45,4 @@ __This contradicts the idea of effective committees being limited to eight membe
   * Most governmental units have very little "discretionary" income.
   * To continue to function at current levels, most services must continue to be funded at current levels.
   * New projects or services require new taxes. 
-Example: In Michigan, special municipal/county services required tax-payer approval of an ear-marked special millage.
+Example: In Michigan, _special_ municipal or county services require tax-payer approval of an ear-marked special millage. (Routine services have no such ear-marked revenue.)
