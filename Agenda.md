@@ -44,4 +44,5 @@ __This contradicts the idea of effective committees being limited to eight membe
   * The funding (budget) process decides the trade-offs between all of the demands and proposals.
   * Most governmental units have very little "discretionary" income.
   * To continue to function at current levels, most services must continue to be funded at current levels.
-  * New projects require new taxes or the completion of prior projects. 
+  * New projects or services require new taxes. 
+Example: In Michigan, special municipal/county services required tax-payer approval of an ear-marked special millage.
