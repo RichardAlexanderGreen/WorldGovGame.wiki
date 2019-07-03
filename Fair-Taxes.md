@@ -7,7 +7,7 @@ The more detailed implication is that the source of the tax revenue should be be
 **Some of the more obvious relationships:**
 
 * Property services (e.g. fire protection, security patrols, neighborhood watch) should be supported by property taxes. 
-* Agricultural services may be supported by a tax on farm land. 
+* Agricultural services may be supported by a tax on farm revenue.
 * Sales taxes are appropriate for the support of consumer protection services. 
 * Payroll taxes (paid by employees and employers) are appropriate for the support of employee protections.
 * Transaction fees are appropriate for services that regulate markets and register ownership.
