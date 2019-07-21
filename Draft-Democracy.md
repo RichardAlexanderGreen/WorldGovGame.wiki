@@ -8,12 +8,14 @@ To reduce the ability of vendors to corrupt the process, we will have some separ
 Representatives drafted to serve at higher levels will have some experience serving as representatives at lower levels. We believe that those who are making decisions affecting larger populations should first have some experience where they dealt with proposals affecting smaller populations. Furthermore, we believe that their effectiveness should have been validated by peer reviews.    
 
 **Levels**  
-The fan-out ratio between [[Levels]] is generally factors of eight up to the national or continental level. The smallest level is a block (about 20 people), the highest is the planet (several billion). There are approximately 40 (10x4) levels of legislative difficulty. Hence, there will be about 40 levels of player ranking.
+The fan-out ratio between [[Levels]] is generally factors of eight up to the national or continental level. The smallest level is a block (about 20 people), the highest is the planet (several billion). There are approximately 40 (10x4) levels of legislative difficulty. This means that if a person is drafted as often as once a year, it would take 40 years to reach the top-most roles. That would place top-ranked representatives in their 60s - which seems appropriate.
+
    * At each level of legislation, the degree of difficulty is (IMO):
      * Writing proposals.
      * Ranking proposals.
      * Voting on proposals.
      * Budgeting proposals. (I believe that budgeting is much harder than writing, ranking, and voting.)
+
    * It may be useful to have a "house of elders" with a veto power once we get to a certain level.
      * Does this increase the number of levels? 
      * Does it coincide with the population of potential draftees for the next level?
