@@ -6,11 +6,11 @@ The constitution should have some means of "re-districting" to maintain this rat
 ### How does this compare to the existing USA fan-out ratios?
 The USA federal system has a fan-out ratio on the order of 50-60 for the first two layers.
 * USA ==> 50 states + several territories.
-* States have an average is about 50 counties. (3144 county and county-equivalent / 60)
+* States have an average of about 50 counties. (3144 county and county-equivalent / 60)
 
 The next two levels tend to have a smaller fan-out.  
-* Each county has an average of about 21 municipal units. (a) (65,000 / 3144 counties) (b)
-* Each city or town ==> 5-50 city council members that typically represent smaller geographic subdivisions. (c)
+* Each county has an average of about 21 municipal units. 
+* Each city or town ==> 5-50 city council members that typically represent smaller geographic subdivisions (wards).
 (Some cities elect council members at-large.)
 
 (a) The county Richard lives in has 27 cities, villages and townships.   
