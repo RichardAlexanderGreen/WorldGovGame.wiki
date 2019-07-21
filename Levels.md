@@ -5,7 +5,7 @@ The population of various levels may vary by a factor of 12 or so. The main dist
      But the number of adults varies between 1 and 4, and about 20-25% of households will have one or two children (aged 20 or less).  
      Our administrative levels do not include household governance.
    * A [[block]] has at least 8 households - roughly 16 adults and 4 children. (children aged zero to twenty)
-     * The geography of an ideal block includes a central "spare lot" to be administered by the block's citizens.
+     * The geography of an ideal ([[low-density]]) block includes a central "spare lot" to be administered by the block's citizens.
      * A block's infrastructure may also include shared walking paths, parking areas, landscaping, lighting - distinct or excluded from neighborhood responsibilities.
    * A [[neighborhood]] has eight [[block]]s.  
      * A low-density population is about 128 adults with 32 children.
