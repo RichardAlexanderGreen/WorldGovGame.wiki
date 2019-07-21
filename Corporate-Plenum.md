@@ -1,5 +1,5 @@
-The [[solar]] government administers business services and regulations. 
-Corporate taxes pay for most of those services.
+The [[Solar]] government administers business services and regulations. 
+Corporate revenue taxes pay for most of those services.
 Note: Our definition of "corporation" includes all limited liability companies and partnerships.
 (Perhaps we should widen the definition to include all parties that employ more than a certain number of workers. Thus all enterprises, regardless of their ownership or structure, would be included.)
 
