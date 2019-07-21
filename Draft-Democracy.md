@@ -3,10 +3,6 @@ To avoid the problems associated with campaign financing, party ideology, and se
 
 **Separation of Legislation Duties**  
 To reduce the ability of vendors to corrupt the process, we will have some separation of functions. One committee will accept proposals. Another will prioritize proposals for consideration. Another will determine or validate the funding required for a viable service or product. Finally, the decision to ear-mark tax revenues to a proposal will fall to budget voters who will vote ear-marked tax-revenue shares in support of specific proposals. A minimum number of budget voters must vote shares and no voter may allocate more than a specific percentage of the funding required.
-   * _Draftees_ perform the legislative duties indicated. The game provides collaborative software.
-     _Lobbyists_ may submit proposals with suggested budgets. They may attempt to influence players. 
-     _Purchasing Agents_ operate the bidding system (RFP) and select the winning vendor.
-     _Journalists_ watch to detect corruption.
    
 **Meritocracy**   
 Representatives drafted to serve at higher levels will have some experience serving as representatives at lower levels. We believe that those who are making decisions affecting larger populations should first have some experience where they dealt with proposals affecting smaller populations. Furthermore, we believe that their effectiveness should have been validated by peer reviews.    
