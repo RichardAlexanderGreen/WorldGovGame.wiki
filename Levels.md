@@ -74,7 +74,7 @@ The population of various levels may vary by a factor of 12 or so. The main dist
        * Collision avoidance (includes tracking of both natural and man-made objects).
        * Space junk clean-up.
 
-Note that every level of administration may delegate to the levels below, and collaborate up, down, and sideways. However, unfunded mandates are not acceptable. (Perhaps, such delegation should require that the citizens of the affected jurisdiction vote to accept the mandate.)
+Note that every level of administration may delegate to the levels below, and collaborate up, down, and sideways. However, _unfunded mandates are not acceptable_. (Perhaps, such delegation should require that the citizens of the affected jurisdiction vote to accept the mandate.)
 
 
      
