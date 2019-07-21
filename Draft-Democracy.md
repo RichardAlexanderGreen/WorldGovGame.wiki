@@ -6,11 +6,6 @@ To reduce the ability of vendors to corrupt the process, we will have some separ
    
 **Meritocracy**   
 Representatives drafted to serve at higher levels will have some experience serving as representatives at lower levels. We believe that those who are making decisions affecting larger populations should first have some experience where they dealt with proposals affecting smaller populations. Furthermore, we believe that their effectiveness should have been validated by peer reviews.    
-   * Based on peer reviews, players become qualified to operate at higher levels.
-   * Those operating at higher levels score more points per successful move.
-   * The success of a move is based on peer reviews for draftees.
-   * Lobbyists scores depend on moving proposals through the process.
-   * Journalist and Purchasing Agent scores are TBD.
 
 **Levels**  
 The fan-out ratio between [[Levels]] is generally factors of eight up to the national or continental level. The smallest level is a block (about 20 people), the highest is the planet (several billion). There are approximately 40 (10x4) levels of legislative difficulty. Hence, there will be about 40 levels of player ranking.
