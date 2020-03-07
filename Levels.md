@@ -4,10 +4,11 @@ The population of various levels may vary by a factor of 12 or so. The main dist
    * A typical [[household]] has 2 adult citizens. 
      But the number of adults varies between 1 and 4, and about 20-25% of households will have one or two children (aged 20 or less).  
      Our administrative levels do not include household governance.
-   * A [[block]] has at least 8 households. That means 16 adults and about 4 children. (aged zero to twenty)
-     * The geography of the block includes a central square to be administered by the block`s citizens.
+   * A [[neighborhood block]] has at least 8 households - roughly 16 adults and 4 children. (children aged zero to twenty)
+     * The geography of an ideal ([[low-density]]) block includes a central "spare lot" to be administered by the block's citizens.
+     * A block's infrastructure may also include shared walking paths, parking areas, landscaping, lighting - distinct or excluded from neighborhood responsibilities.
    * A [[neighborhood]] has eight [[block]]s.  
-     * A low-density population is about 100 adults with 25 children.
+     * A low-density population is about 128 adults with 32 children.
      * A neighborhood administers one vacant block - typically a park square but other usages, such as parking may make more sense to the residents.
      * A neighborhood administers its own security infrastructure and internal streets and walkways.
    * A [[ward]] has eight [[neighborhood]]s.
@@ -50,25 +51,39 @@ The population of various levels may vary by a factor of 12 or so. The main dist
      * A low-density population is about 256 million adults with 64 million children.
      * A continental supports continental highways, rails, and air traffic control.
    * A [[planetary]] has eight [[continental]] subdivisions.
-     * The low-density population is about 4 billion adults with 1 billion children.
+     * The low-density population is about 2 billion adults with 500 million children.
      * The planetary supports inter-continental infrastructure.
        * The planetary controls the oceans and seas, atmosphere, electromagnetic bandwidth, near-earth orbits, and the planetary currency.
      * The planetary is responsible for preventing and responding to epidemics.      
      * The planetary supports major research initiatives in the basic sciences.
      * The planetary adjudicates regional and continental disputes.
        * The planetary enforces disarmament.
+<<<<<<< HEAD
        * The planetary may muster an army by drafting citizens from the entire population. (If needed, to enforce disarmament.)
    * The [[solar]] has [[planetary]] subdivisions.
      * The current subdivisions include [[Earth]], [[Lunar]], [[Mars]], [[Belt]].
      * The solar taxes and regulates corporations.
        * Corporations are defined to include any kind of limited liability company.
        * There is a separate legislature for corporations. [[Corporate Plenum]].
+=======
+         * The planetary may muster an army by drafting citizens from the entire population.
+         * Since armies and wars are illegal, 
+           a planetary army should only be needed if some governmental unit or corporation has gone rogue.
+       * The planetary is supported by an annual head tax paid by all non-indigent citizens. 
+   * The [[solar]] has [[planetary]] subdivisions.
+     * The current subdivisions include [[Earth]], [[cislunar]], [[Mars]], [[Venus]], [[Mercury]], [[Belt]].
+     * The solar taxes and regulates corporations.
+       * Corporations are defined to include any kind of limited liability company.
+       * There is a separate legislature for corporations. [[Corporate Plenum]].
+       * Human representatives are drafted at random from registered corporation employees.
+       * Representatives have equal votes regardless of the taxes paid by their respective corporations.
+>>>>>>> b0e1a05b210f1a4f57a68dc5741b909d8fa2ec6b
      * Solar provides interplanetary infrastructure.
        * Radiation prediction and warning.
        * Collision avoidance (includes tracking of both natural and man-made objects).
        * Space junk clean-up.
 
-Note that every level of administration may delegate to the levels below, and collaborate up, down, and sideways. 
+Note that every level of administration may delegate to the levels below, and collaborate up, down, and sideways. However, _unfunded mandates are not acceptable_. (Perhaps, such delegation should require that the citizens of the affected jurisdiction vote to accept the mandate.)
 
 
      
