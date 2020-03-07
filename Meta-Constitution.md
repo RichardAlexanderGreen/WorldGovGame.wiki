@@ -16,4 +16,4 @@
 ### Rules and Ethics regulate citizen, representative, judicial, and executive behavior.
 * Rules and Guidelines indicate the constraints and responses expected of participants.
 * Rules define the process and forms of censure.
-* Group ethical standards motivate censure initiative and prosecution.
+* Group ethical standards motivate censure initiatives and prosecution.

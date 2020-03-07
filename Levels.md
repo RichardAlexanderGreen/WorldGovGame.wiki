@@ -13,7 +13,7 @@ The population of various levels may vary by a factor of 12 or so. The main dist
    * A [[ward]] has eight [[neighborhood]]s.
      * A low-density population is about 1000 adults with 250 children.   
        (We are rounding-down to simplify arithmetic from this level up.)
-     * Each ward administers child care, a nursery school, and elementary school (grades 1-5), and recreational facilities.
+     * Each ward administers child care, a nursery school (preschool), an elementary school (grades K through 5), and recreational facilities.
    * A [[village]] has eight [[ward]]s.
      * A low-density population is about 8,000 adults with 2,000 children.
      * Each village administers a middle School (grades 6,7,8) and a high school (grades 9-12).
@@ -57,18 +57,12 @@ The population of various levels may vary by a factor of 12 or so. The main dist
      * The planetary supports major research initiatives in the basic sciences.
      * The planetary adjudicates regional and continental disputes.
        * The planetary enforces disarmament.
-       * The planetary may muster an army by drafting citizens from the entire population.
-       * The planetary is supported by an annual head tax paid by all non-indigent citizens. 
+       * The planetary may muster an army by drafting citizens from the entire population. (If needed, to enforce disarmament.)
    * The [[solar]] has [[planetary]] subdivisions.
-     * The current subdivisions include [[Earth]], [[cislunar]], [[Mars]], [[Belt]].
+     * The current subdivisions include [[Earth]], [[Lunar]], [[Mars]], [[Belt]].
      * The solar taxes and regulates corporations.
        * Corporations are defined to include any kind of limited liability company.
        * There is a separate legislature for corporations. [[Corporate Plenum]].
-       * Human representatives are drafted at random from registered corporation employees.
-       * Representatives have equal votes regardless of the taxes paid by their respective corporations.
-         * Corporations game the rule by proliferating subunit corporations.  
-           This is partially limited by a "head" tax paid by each corporation.   
-           Each corporation is required to have at least 5 dedicated human employees.
      * Solar provides interplanetary infrastructure.
        * Radiation prediction and warning.
        * Collision avoidance (includes tracking of both natural and man-made objects).
