@@ -10,7 +10,6 @@ The more detailed implication is that the source of the tax revenue should be be
 * Agricultural services may be supported by a tax on farm land. (? or sales ?)
 =======
 * Agricultural services may be supported by a tax on farm revenue.
->>>>>>> b0e1a05b210f1a4f57a68dc5741b909d8fa2ec6b
 * Sales taxes are appropriate for the support of consumer protection services. 
 * Payroll taxes (paid by employees and employers) are appropriate for the support of employee protections.
 * Transaction fees are appropriate for services that regulate markets and register ownership.
@@ -19,7 +18,6 @@ The more detailed implication is that the source of the tax revenue should be be
 * Transportation infrastructure may be supported by fuel taxes. However, fuel taxes are really a proxy-metric for ton-miles. Electric vehicles are getting a "free ride". An alternative is to make all major roads "toll roads" and bill vehicle owners using systems like the electronic (EasyPass) billing systems currently in use on most US toll roads.
 =======
 * Transportation infrastructure may be supported by a tax on ton-miles (currently, fuel tax is a proxy).
->>>>>>> b0e1a05b210f1a4f57a68dc5741b909d8fa2ec6b
 * Parks and recreational facilities may be supported by a distance-related property tax. 
 * Disaster services may be supported by a tax on buildings.
 
