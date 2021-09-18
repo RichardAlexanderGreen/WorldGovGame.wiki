@@ -21,7 +21,8 @@ The more detailed implication is that the source of the tax revenue should be be
 * Old-age pensions and minimum income guarantees should be supported by a tax on personal income.
 * Criminal investigations and police that regulate illegal trades should be paid for by a sales tax on the legalized trades. (e.g. Suppression of illegal drug sales should be paid by a tax on legal drug sales.)
 * The regulation of financial markets should be supported by a "sales" tax based on the buyer's payments. The tax may vary according to the type of instrument. But untaxed instruments have no related services. 
-* Military services should be supported by a tax on international imports and exports. 
+* Non-military international operations should be supported by a tax on international imports and exports. 
+* Military procurement and operations should be funded by a tax on wealth. The rationale is that this is how local fire and protective services are funded and "defense" prevents destruction of property.
 
 **Paying for the draft:**
 * The operation of the legislature session is a kind of administrative overhead. Draftees are compensated for their time. The compensation is related to the prior years' (from one to X years) average income. If the draftee serves for two weeks, the compensation should be equivalent to 2 weeks of the individual's average weekly income based on their tax filings.
