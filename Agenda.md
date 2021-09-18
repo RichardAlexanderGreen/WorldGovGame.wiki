@@ -24,7 +24,7 @@ The following outline identifies the main processes of the participatory democra
   * The Ranking Committee considers some number (say 10) of proposals and ranks them.
   * Ranking is based on the number of points each proposal gets from the committee members.
   * Each member is allocated 100 points.
-  * Proposals that fail to be ranked in the top half are dropped from the agenda.
+  * Proposals that fail to be ranked in the top half (or top three) are dropped from the agenda. (This is a rule of thumb. The committee decides may keep more than three proposals if they think the rankings are close.)
 
 * Budgeting Proposals
   * The Budgeting Committee that defines the minimum budget reviews the original estimates and adjusts the estimate for each proposal that is still in the agenda after the first committee ranks them.
