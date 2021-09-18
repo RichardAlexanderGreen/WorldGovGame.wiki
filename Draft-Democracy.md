@@ -16,9 +16,9 @@ The fan-out ratio between [[Levels]] is generally factors of eight up to the nat
      * Voting on proposals.
      * Budgeting proposals. (I believe that budgeting is much harder than writing, ranking, and voting.)
 
-   * It may be useful to have a "house of elders" with a veto power once we get to a certain level.
+   * It may be useful to have a "[[House Of Elders]]" with a [[veto power]] once we get to a certain level.
      * Does this increase the number of levels? 
      * Does it coincide with the population of potential draftees for the next level?
-     * What process "activates" an elder? Are they drafted also?
+     * What process "activates" a "[[House Of Elders]]" review or consultation? 
 
      
