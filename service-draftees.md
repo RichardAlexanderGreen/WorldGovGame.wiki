@@ -3,4 +3,4 @@ There may be some government service roles where it does not seem wise to out-so
 * Advisory Boards (Who is eligible to be drafted?)
 ***
 
-I consider this concept to be very problematic. Nevertheless, I added it because I suspect some government roles will not fit into the civil service system.
+I consider this concept to be very problematic. Nevertheless, I added it because I suspect some government roles will not fit into the civil service system. I am wary of people who "self-select" themselves for a role. But it seems to work well-enough for volunteer fire departments.
