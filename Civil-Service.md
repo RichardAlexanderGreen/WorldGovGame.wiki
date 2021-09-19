@@ -3,4 +3,4 @@ It also administers the auditing systems used to assure both [[in-house services
 
 Some government services should not be out-sourced for various reasons including:
 - They can not be entrusted to competing profit-driven companies.
-- They are best staffed by draftees as part of the "Draft Democracy" theory of government.
+- They are best staffed by [[service draftees]] as part of the "Draft Democracy" theory of government.
