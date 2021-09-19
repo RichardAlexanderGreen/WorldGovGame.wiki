@@ -28,7 +28,7 @@ The population of various levels may vary by a factor of 12 or so. The main dist
      * Infrastructure includes a small hospital, district court, and social rehabilitation facilities.
      * The county manages minor roads that are outside villages.
      * In addition the the villages, the county includes sufficient agricultural area for [[population sufficiency]].
-       * We will allocate about 2 hectare per person.
+       * We will allocate about _2 hectare per person_.
        * We will need about 160,000 hectare. 
        * This implies that a low-population county requires about 1,600 square kilometer (40 kilometer by 40 kilometer). 
    * A [[metro]] has eight [[county]].
@@ -41,7 +41,7 @@ The population of various levels may vary by a factor of 12 or so. The main dist
      * A province supports a free university, specialized health facilities.
      * A province manages its own disaster planning and disaster volunteers (volunteer brigade).   
        In an major disaster, province will send volunteers to other provinces.
-     * Note: Armies are unneeded and illegal. No brigades may be organized above this level.
+     * Note: Armies are unneeded and illegal. _No brigades may be organized above this level._
    * A [[region]] has eight [[province]]s.
      * A low-density population is about 32 million adults with 8 million children.
      * A region manages the regional transportation systems including highways, rails, canals, and airports.
@@ -64,7 +64,7 @@ The population of various levels may vary by a factor of 12 or so. The main dist
      * The current subdivisions include [[Earth]], [[Lunar]], [[Mars]], [[Belt]].
      * The solar taxes and regulates corporations.
        * Corporations are defined to include any kind of limited liability company.
-       * There is a separate legislature for corporations. [[Corporate Plenum]].
+       * There is a separate forum for corporations. [[Corporate Plenum]].
 =======
          * The planetary may muster an army by drafting citizens from the entire population.
          * Since armies and wars are illegal, 
@@ -77,7 +77,6 @@ The population of various levels may vary by a factor of 12 or so. The main dist
        * There is a separate legislature for corporations. [[Corporate Plenum]].
        * Human representatives are drafted at random from registered corporation employees.
        * Representatives have equal votes regardless of the taxes paid by their respective corporations.
->>>>>>> b0e1a05b210f1a4f57a68dc5741b909d8fa2ec6b
      * Solar provides interplanetary infrastructure.
        * Radiation prediction and warning.
        * Collision avoidance (includes tracking of both natural and man-made objects).
