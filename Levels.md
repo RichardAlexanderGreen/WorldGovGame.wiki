@@ -39,9 +39,9 @@ The population of various levels may vary by a factor of 12 or so. The main dist
      * A low-density population is about 4 million adults with 1 million children.
      * The province area should be over well over 100,000 square kilometer to allow sufficient farm land and wild areas.
      * A province supports a free university, specialized health facilities.
-     * A province manages its own disaster planning and disaster volunteers (volunteer brigade).   
+     * A province manages its own disaster planning and disaster volunteers (volunteer [[brigades]]).   
        In an major disaster, province will send volunteers to other provinces.
-     * Note: Armies are unneeded and illegal. _No brigades may be organized above this level._
+     * Note: Armies are unneeded and illegal. _No [[brigades]] may be organized above this level._
    * A [[region]] has eight [[province]]s.
      * A low-density population is about 32 million adults with 8 million children.
      * A region manages the regional transportation systems including highways, rails, canals, and airports.
@@ -58,8 +58,7 @@ The population of various levels may vary by a factor of 12 or so. The main dist
      * The planetary supports major research initiatives in the basic sciences.
      * The planetary adjudicates regional and continental disputes.
        * The planetary enforces disarmament.
-<<<<<<< HEAD
-       * The planetary may muster an army by drafting citizens from the entire population. (If needed, to enforce disarmament.)
+       * In an planet-wide emergency, a planetary may muster an army by drafting citizens from the entire population. 
    * The [[solar]] has [[planetary]] subdivisions.
      * The current subdivisions include [[Earth]], [[Lunar]], [[Mars]], [[Belt]].
      * The solar taxes and regulates corporations.
