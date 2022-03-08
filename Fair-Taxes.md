@@ -1,3 +1,5 @@
+_Fair Taxation means you get what you pay for and pay for what you get._
+
 Our current tax system will tax anything it can and spend the resulting revenue without any relation between revenue source and government service or regulatory effect. The result lacks rationality and equity.
 
 The basic principle of fair taxes is that the relationship between a tax and a service should be  relatively direct.
